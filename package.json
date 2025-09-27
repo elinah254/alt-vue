@@ -1,0 +1,26 @@
+{
+  "name": "alt-vue-migration",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.3.4",
+    "vue-router": "^4.2.5",
+    "@tanstack/vue-query": "^5.0.0",
+    "axios": "^1.4.0",
+    "vue-toastification": "^2.0.0-rc.5",
+    "pinia": "^2.0.35"
+  },
+  "devDependencies": {
+    "vite": "^5.4.10",
+    "@vitejs/plugin-vue": "^4.6.2",
+    "tailwindcss": "^3.4.10",
+    "postcss": "^8.4.24",
+    "autoprefixer": "^10.4.14"
+  }
+}

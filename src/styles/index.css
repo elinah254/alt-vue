@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Carry over original index.css content from the React project if you want to merge manually. */
+body { @apply bg-white text-black; }
