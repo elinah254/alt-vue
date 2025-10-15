@@ -1,17 +1,15 @@
-import { createRouter, createWebHistory } from 'vue-router'
-import Home from '../pages/Home.vue'
-import TodoDetail from '../pages/TodoDetail.vue'
-import NotFound from '../pages/NotFound.vue'
+import { createRouter, createWebHistory } from 'vue-router';
+import Home from '../pages/Home.vue';
+import ChatAssistant from '../components/ChatAssistant.vue'; // import the chat component
 
 const routes = [
-  { path: '/', component: Home },
-  { path: '/todos/:id', component: TodoDetail, props: true },
-  { path: '/:pathMatch(.*)*', component: NotFound },
-]
+  { path: '/', name: 'Home', component: Home },
+  { path: '/chat', name: 'Chat', component: ChatAssistant }, // this matches the navbar link
+];
 
 const router = createRouter({
   history: createWebHistory(),
   routes,
-})
+});
 
-export default router
+export default router;
